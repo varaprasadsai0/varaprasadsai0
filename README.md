@@ -1,5 +1,3 @@
-
-
 <p align="center">
   <a href="https://saivarap-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-saivarap--portfolio.vercel.app-5EEAD4?style=for-the-badge&labelColor=0B1120" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/svara-prasad"><img src="https://img.shields.io/badge/LinkedIn-svara--prasad-5EEAD4?style=for-the-badge&logo=linkedin&logoColor=5EEAD4&labelColor=0B1120" alt="LinkedIn"></a>
@@ -19,7 +17,7 @@ certified: Azure Fundamentals (AZ-900) · Azure AI Fundamentals (AI-900)
 
 ### 🚀 Highlights
 
-| | |
+| Impact | What I did |
 |---|---|
 | ⚡ **30 min → under 60 s** | Re-architected a batch planning workflow at Amazon into an event-driven pipeline (SQS, SNS, Lambda, Step Functions) |
 | 🤖 **Multi-agent LLM assistant** | Bedrock + MCP + RAG over Knowledge Bases; planners and ops staff use it to get answers without waiting on engineers |
