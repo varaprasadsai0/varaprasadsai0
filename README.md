@@ -1,4 +1,4 @@
-<img src="assets/header.png" alt="Sai Vara Prasad Pappu: Full-stack + AI software engineer. From UI to AI." width="100%">
+
 
 <p align="center">
   <a href="https://saivarap-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-saivarap--portfolio.vercel.app-5EEAD4?style=for-the-badge&labelColor=0B1120" alt="Portfolio"></a>
